@@ -1,3 +1,3 @@
-// Autogenererad av scraper.js – 2026-12-21T10:11:34.485Z
+// Autogenererad av scraper.js – 2026-12-22T09:54:14.452Z
 // Kör "node scraper.js" för att uppdatera
 window.JOBBSAFARI_DATA = [];
